@@ -1,0 +1,13 @@
+# Secrets et mots de passe
+.env
+mosquitto/config/passwd
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+venv/
+
+# Données locales générées
+mosquitto/data/
+mosquitto/log/nodered/flows/*_cred.json*
+nodered/flows/*.backup
