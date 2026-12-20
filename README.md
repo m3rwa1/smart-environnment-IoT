@@ -71,3 +71,6 @@ Résultat attendu : rejet propre dans les logs Node-RED (`EDGE REJET`) sans arr�
 ```powershell
 docker exec -it iot-postgres psql -U iot_admin -d smart_environment -c "SELECT room_id, temperature, humidity, co2, room_state FROM measurements ORDER BY id DESC LIMIT 10;"
 ```
+
+Réalisé par : Marwa Nia et Maryam Bekkaoui 
+IA DI S5 
